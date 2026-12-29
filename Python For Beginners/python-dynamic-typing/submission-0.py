@@ -1,0 +1,10 @@
+variable=5
+print(type(variable))
+variable=25.6
+print(type(variable))
+variable=True
+print(type(variable))
+variable="hello"
+print(type(variable))
+variable=[4,5,6]
+print(type(variable))
